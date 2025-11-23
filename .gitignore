@@ -1,0 +1,22 @@
+# Dependencies
+node_modules
+
+# Builds
+.next
+build
+
+# Package manager
+yarn-debug.log*
+yarn-error.log*
+
+# Sensitive data
+.env*
+.ssh
+key.json
+
+# Vercel
+.vercel
+
+# Typescript
+*.tsbuildinfo
+next-env.d.ts

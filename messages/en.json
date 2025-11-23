@@ -1,0 +1,173 @@
+{
+  "common": {
+    "app-name": "Newme",
+    "user-agreement": "Terms of use",
+    "contact-support": "Contact support",
+    "rights-reserved": "All rights reserved",
+    "try-newme": "Try Newme",
+    "days": "{number, plural, =1 {# day} other {# days}}",
+    "hours": "{number, plural, =1 {# hour} other {# hours}}",
+    "minutes": "{number, plural, =1 {# minute} other {# minutes}}",
+    "seconds": "{number, plural, =1 {# second} other {# seconds}}",
+    "people-objective": "{number, plural, zero {человек} one {человек} few {человека} many {человек} other {человек}}",
+    "sales-objective": "{number, plural, zero {продаж} one {продажу} few {продажи} many {продаж} other {продаж}}",
+    "rubles-objective": "{number, plural, zero {рублей} one {рубль} few {рубля} many {рублей} other {рублей}}"
+  },
+  "Hero": {
+    "create": "Create",
+    "stories": "stories",
+    "ideas": "ideas",
+    "posts": "posts",
+    "courses": "courses",
+    "meanings": "meanings",
+    "yourself": "yourself",
+    "with-ai-help": "with the help of artificial intelligence"
+  },
+  "Pricing": {
+    "remaining-until-end-of-sale": "Remaining until the end of the sale",
+    "cheaper": "Cheaper",
+    "yearly-subscription": "Yearly subscription",
+    "monthly-subscription": "Monthly subscription",
+    "yearly-fee": "Yearly fee",
+    "monthly-fee": "Monthly fee",
+    "per-month": "Per month",
+    "continue": "Continue",
+    "choose-tariff": "Choose a tariff",
+    "discount": "{number}% discount",
+    "create-content-with-newme": "Create content with Newme",
+    "form": {
+      "name": {
+        "placeholder": "Name",
+        "required-error-message": "You should enter your name"
+      },
+      "phone": {
+        "placeholder": "Phone",
+        "required-error-message": "You should enter your phone number",
+        "incorrect-error-message": "You should enter correct phone number"
+      },
+      "email": {
+        "placeholder": "Email",
+        "required-error-message": "You should enter your email address",
+        "incorrect-error-message": "You should enter correct email address"
+      }
+    },
+    "by-clicking-you-agree-with": "By clicking \"{text}\", you agree with",
+    "user-agreement-link": "user agreement"
+  },
+  "BecomeUser": {
+    "how-to-become-user": "Как стать пользователем?",
+    "submit-application": "Первый закрытый запуск Ньюми уже состоялся. Более 2000 пользователей уже создают контент с\u00A0помощью Ньюми.\n\nОставьте заявку, чтобы не\u00A0пропустить следующий запуск и\u00A0узнать о старте закрытых продаж"
+  },
+  "Reviews": {
+    "what-users-say": "What do the users say?",
+    "what-users-say-about-newme": "What are users saying about Newme?",
+    "we-limited-users-amount": "We limited the first user group to 50 Newmy first-timers and carefully considered all their wishes.",
+    "50-early-adopters": "Newme's first users were 50 early adopters who helped us amplify the results and functionality of artificial intelligence.\n\nNow Newme is available to more than 1,000 users. Here's what they're saying",
+    "show-all-reviews": "Show all reviews",
+    "list": {
+      "user-1": {
+        "name": "Alexei Mikhailov",
+        "review": "The course is 100% true to its name! I quickly mastered the program, which before by its appearance caused only horror and complete incomprehension."
+      },
+      "user-2": {
+        "name": "Maria Semyonova",
+        "review": "I am a programmer. For a long time I was involved in developing and implementing systems, and then managed IT departments of large energy companies. Now it's time for me to make a change, and I thought I needed to update my knowledge. Especially since I had no theoretical background in project management."
+      },
+      "user-3": {
+        "name": "Alexei Mikhailov",
+        "review": "The course is 100% true to its name! I quickly mastered the program, which before by its appearance caused only horror and complete incomprehension."
+      },
+      "user-4": {
+        "name": "Maria Semyonova",
+        "review": "I am a programmer. For a long time I was involved in developing and implementing systems, and then managed IT departments of large energy companies. Now it's time for me to make a change, and I thought I needed to update my knowledge. Especially since I had no theoretical background in project management."
+      },
+      "user-5": {
+        "name": "Alexei Mikhailov",
+        "review": "The course is 100% true to its name! I quickly mastered the program, which before by its appearance caused only horror and complete incomprehension."
+      }
+    }
+  },
+  "ApplicationForm": {
+    "first-row": "Будьте в\u00A0первых рядах ",
+    "private-sale": "Оставьте заявку, чтобы получить уведомление о старте продаж."
+  },
+  "Possibilities": {
+    "what-can-newme-do": "What can Newme do?",
+    "choose-tasks": "Choose tasks for Newme",
+    "personalize-requests": "Personalize your requests",
+    "get-content": "Get ready-made content",
+    "create-content": "Создавать контент — сториз, посты или рилз",
+    "generate-ideas-and-plans": "Придумывать идеи, планы для\u00A0прогрева аудитории и\u00A0чек-листы по их реализации",
+    "make-unboxing": "Делать распаковку экспертности и\u00A0личности",
+    "answer-any-questions": "Отвечать на\u00A0любые вопросы в\u00A0чате"
+  },
+  "Features": {
+    "speed-10x-title": "Speed x10",
+    "speed-10x-description": "With Newme the speed of creating content for your social networks increases by 10 times",
+    "hyper-personalization-title": "Hyper&shy;personalization",
+    "hyper-personalization-description": "Newme takes into account information about you and your preferences when creating content",
+    "trainable-ai-title": "Trainable Artificial Intelligence",
+    "trainable-ai-description": "Every day AI becomes smarter by training on data and receiving feedback from you"
+  },
+  "FAQ": {
+    "title": "Have any questions? We'll answer.",
+    "list": {
+      "what-is-newme": {
+        "question": "What is Newme?",
+        "answer": "Newme is your assistant in creating original and high-quality content, based on complex artificial intelligence algorithms."
+      },
+      "differs-from-chatgpt": {
+        "question": "How does it differ from ChatGPT?",
+        "answer": "Newme is a neural network that has been pre-trained with the most modern tools for production, marketing, and sales on social networks. We trained it for a whole year. \n\nIn addition, you get access to ChatGPT in Newme. Newme includes GPT, but GPT does not include Newme."
+      },
+      "how-much-time": {
+        "question": "How much time will it take to understand Newme?",
+        "answer": "Just a few minutes. Newme is an intuitive service, you will be able to figure it out on your own the first time. To speed up the process, you will have simple and brief training and a care service."
+      },
+      "is-for-newbe": {
+        "question": "Is it suitable for a beginner?",
+        "answer": "Yes, for beginners in content creation, Newme will help with unpacking themes and content ideas. Training materials and a care service will help you understand how the service works."
+      },
+      "will-it-fit-me": {
+        "question": "Will Newme be suitable for creating content in my narrow niche?",
+        "answer": "Yes. Newme has access to all the knowledge of the Internet, and it also processes the information that you enter when creating content."
+      },
+      "can-i-sell-content": {
+        "question": "Can I earn money online with Newme?",
+        "answer": "Of course! With the lessons about earning with Newme, which you will receive when purchasing, you will understand how to do it."
+      },
+      "is-content-unique": {
+        "question": "Will the content created by Newme be completely unique?",
+        "answer": "Yes, Newme creates unique options for all users, even if their topics and the amount of input information coincide."
+      },
+      "is-publish-ready": {
+        "question": "Is the content created by Newme fully ready for publication?",
+        "answer": "Newme can create different versions of content, depending on how much information you enter. Some people like the result completely, some make their own changes. However, with Newme, creating content is faster and easier."
+      },
+      "can-i-upgrade-subscription": {
+        "question": "Will it be possible to upgrade to an annual tariff after purchasing a monthly tariff?",
+        "answer": "Only within the first month after purchase. As the sales window and the opportunity to purchase will be closed, you will only have one offer to upgrade the tariff at the end of the first month of use. However, it is much more profitable to choose an annual tariff right away."
+      },
+      "are-any-restrictions": {
+        "question": "Is there a limit on the amount of material created per day?",
+        "answer": "Yes. However, this will be enough for regular content creation."
+      },
+      "access-to-only-one-thing": {
+        "question": "Can I buy access to only one section, for example, stories?",
+        "answer": "No, you buy all the possibilities of Newme at once. This is a simple way to start creating different types of content."
+      },
+      "can-i-use-from-phone": {
+        "question": "Can I use it only from a phone and from which one?",
+        "answer": "Yes, you can use Newme from any phone, using it from the browser as a website, and also saving it on the phone screen as an application. The information will be saved and you will see the same thing, using it from a computer and a phone."
+      },
+      "how-to-ask-question": {
+        "question": "I want to ask a question, where should I write?",
+        "answer": "To answer the question, write to the email "
+      }
+    }
+  },
+  "CTA": {
+    "creativity-getting-started": "Your creativity is just getting started",
+    "join-newme": "Join Newme and continue to impress your audience"
+  }
+}

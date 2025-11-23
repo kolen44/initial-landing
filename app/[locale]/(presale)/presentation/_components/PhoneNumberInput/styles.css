@@ -1,0 +1,11 @@
+.PhoneInput {
+  @apply w-full border border-transparent rounded-xl bg-black/5 gap-4;
+}
+
+.PhoneInputCountry {
+  @apply m-0 pl-5;
+}
+
+.PhoneInputInput {
+  @apply w-full bg-transparent pr-5 py-4 outline-none border-none font-semibold text-[18px] leading-[28px] placeholder:text-black/50;
+}

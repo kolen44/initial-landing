@@ -1,0 +1,151 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Preload images that will be used in css */
+
+body::after {
+  position: absolute;
+  z-index: -1;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+  content: url('/images/button0.png') url('/images/button1.png')
+    url('/images/button2.png') url('/images/button3.png')
+    url('/images/button4.png') url('/images/button5.png');
+}
+
+/* Remove arrows on number input in Chrome, Safari, Edge, Opera */
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Remove arrows on number input in Firefox */
+
+input[type='number'] {
+  appearance: textfield;
+  -moz-appearance: textfield;
+}
+
+/* Tags styling */
+
+video {
+  mask-image: -webkit-radial-gradient(white, black);
+  -webkit-mask-image: -webkit-radial-gradient(white, black);
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  -moz-backface-visibility: hidden;
+}
+
+/* Gradient link */
+
+.gradient-link {
+  background-color: #1a1a1a;
+}
+
+.gradient-link.animate-start {
+  animation: gradient 3s linear normal;
+}
+
+.gradient-link.animate-end {
+  animation: gradient 3s linear reverse;
+}
+
+@keyframes gradient {
+  0% {
+    background-image: url('/images/button0.png');
+  }
+  20% {
+    background-image: url('/images/button1.png');
+  }
+  40% {
+    background-image: url('/images/button2.png');
+  }
+  60% {
+    background-image: url('/images/button3.png');
+  }
+  80% {
+    background-image: url('/images/button4.png');
+  }
+  100% {
+    background-image: url('/images/button5.png');
+  }
+}
+
+/* Cursor for typing animation */
+
+.typing-cursor {
+  animation: blink 0.75s step-end infinite;
+}
+
+@keyframes blink {
+  from,
+  to {
+    background-color: transparent;
+  }
+  50% {
+    background-color: #bb97db;
+  }
+}
+
+/* Gradient text */
+.gradient-text {
+  background-image: linear-gradient(
+    270deg,
+    #290dd2 0%,
+    #6a4dff 31.46%,
+    #fa84f6 65.88%,
+    #fd6a00 100%
+  );
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+
+/* Features styles for slide in up animation */
+
+.horizontal-scroll {
+  overflow-x: auto;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.horizontal-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+/* Animated text filled with purple in the footer */
+
+.animated-text.in-viewport {
+  background: linear-gradient(to right, #d252ff 50%, white 50%);
+  background-size: 200% 100%;
+  background-position: 100% 0;
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: fill-text 3s linear;
+  animation-fill-mode: forwards;
+}
+
+@keyframes fill-text {
+  0% {
+    background-position: 100% 0;
+  }
+  100% {
+    background-position: 0 0;
+  }
+}
+
+.instagram-gradient {
+  background: linear-gradient(
+    87deg,
+    #ffd643 -7.72%,
+    #e54548 30.21%,
+    #ed63e5 68.14%,
+    #712fff 107.21%
+  );
+}

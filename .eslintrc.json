@@ -1,0 +1,100 @@
+{
+  "env": {
+    "browser": true,
+    "commonjs": true,
+    "es6": true,
+    "node": true
+  },
+  "extends": [
+    "next",
+    "plugin:@typescript-eslint/recommended",
+    "plugin:prettier/recommended",
+    "plugin:tailwindcss/recommended"
+  ],
+  "plugins": ["tailwindcss"],
+  "rules": {
+    "tailwindcss/enforces-shorthand": 0,
+    "tailwindcss/no-custom-classname": 0,
+    "@typescript-eslint/ban-ts-comment": 0,
+    "@typescript-eslint/no-var-requires": 0,
+    "@typescript-eslint/no-explicit-any": 0,
+    "@typescript-eslint/no-unused-vars": [
+      "error",
+      { "varsIgnorePattern": "^_" }
+    ],
+    "prefer-const": 2,
+    "one-var": [2, { "let": "never", "const": "never" }],
+    "no-use-before-define": "off",
+    "no-constant-condition": ["error", { "checkLoops": false }],
+    "react/prop-types": 0,
+    "react-hooks/exhaustive-deps": 0,
+    "import/order": [
+      "error",
+      {
+        "groups": [
+          "object",
+          "builtin",
+          "external",
+          "internal",
+          "parent",
+          "sibling",
+          "index"
+        ],
+        "pathGroups": [
+          {
+            "pattern": "@/_providers/**",
+            "group": "internal",
+            "position": "after"
+          },
+          {
+            "pattern": "@/_data/**",
+            "group": "internal",
+            "position": "after"
+          },
+          {
+            "pattern": "@/_utils/**",
+            "group": "internal",
+            "position": "after"
+          },
+          {
+            "pattern": "@/_lib/**",
+            "group": "internal",
+            "position": "after"
+          },
+          {
+            "pattern": "@/_services/**",
+            "group": "internal",
+            "position": "after"
+          },
+          {
+            "pattern": "@/_hooks/**",
+            "group": "internal",
+            "position": "after" 
+          },
+          {
+            "pattern": "@/_components/**",
+            "group": "internal",
+            "position": "after"
+          },
+          {
+            "pattern": "../**",
+            "group": "sibling",
+            "position": "before"
+          },
+          {
+            "pattern": "/public/**",
+            "patternOptions": { "matchBase": true },
+            "group": "index",
+            "position": "after"
+          }
+        ],
+        "alphabetize": {
+          "order": "asc"
+        },
+        "newlines-between": "always-and-inside-groups",
+        "pathGroupsExcludedImportTypes": ["builtin"]
+      }
+    ],
+    "prettier/prettier": ["error", { "endOfLine": "auto" }]
+  }
+}
